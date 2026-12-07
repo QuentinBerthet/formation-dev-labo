@@ -54,7 +54,11 @@ verif "Docker Compose"             docker compose version
 echo
 echo "=== 2. Internet depuis le codespace"
 verif "Bibliothèques Python (PyPI)" python3 -m pip download flask --no-deps --quiet -d /tmp/verif-pip
-verif "Images Docker (Docker Hub)"  docker run --rm hello-world
+bonjour_docker() {
+  # Affiche la ligne « Hello from Docker! » (et pas « Unable to find image… », qui est normal)
+  docker run --rm hello-world 2>&1 | grep -m1 "Hello from Docker"
+}
+verif "Images Docker (Docker Hub)"  bonjour_docker
 
 echo
 echo "=== 3. Construire et lancer une image (comme dans les exercices M5)"
