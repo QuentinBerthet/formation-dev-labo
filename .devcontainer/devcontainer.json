@@ -5,7 +5,7 @@
   "name": "Formation stagiaires – labo Dev",
 
   // Python 3.12 sur Debian, avec Git déjà installé
-  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
 
   // Docker à l'intérieur du codespace (docker, docker compose, docker build)
   "features": {
