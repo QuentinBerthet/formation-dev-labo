@@ -1,0 +1,36 @@
+// Machine de travail des stagiaires (GitHub Codespaces).
+// GitHub lit ce fichier quand on crée un codespace : il prépare une machine Linux
+// avec Python 3.12, Git et Docker (+ Docker Compose), et ouvre VS Code dedans.
+{
+  "name": "Formation stagiaires – labo Dev",
+
+  // Python 3.12 sur Debian, avec Git déjà installé
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+
+  // Docker à l'intérieur du codespace (docker, docker compose, docker build)
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+
+  // Extensions VS Code installées automatiquement
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-azuretools.vscode-docker"
+      ],
+      "settings": {
+        "files.eol": "\n"
+      }
+    }
+  },
+
+  // Ports des exercices : VS Code propose de les ouvrir dans le navigateur
+  "portsAttributes": {
+    "5000": { "label": "Application Flask", "onAutoForward": "notify" },
+    "8080": { "label": "Application dans un conteneur", "onAutoForward": "notify" }
+  },
+
+  // Message affiché à la première ouverture
+  "postCreateCommand": "echo 'Codespace prêt. Pour vérifier : bash verifier.sh'"
+}

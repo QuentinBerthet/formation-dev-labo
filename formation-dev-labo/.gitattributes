@@ -1,0 +1,3 @@
+# Tous les fichiers texte en fins de ligne Unix (LF) : ils sont utilisés sous Linux
+# (codespace, conteneurs). Sinon : erreurs « \r: command not found » dans les scripts.
+* text=auto eol=lf

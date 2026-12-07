@@ -1,0 +1,6 @@
+Exercice DEV-P-M5-03 – Réduire les risques d'une image
+
+image_demo/ contient un Dockerfile volontairement perfectible
+(image lourde, exécution en root, faux secret intégré). Aucun vrai secret.
+
+Toutes les données sont fictives. Les fichiers fournis sont des points de départ, pas des solutions.

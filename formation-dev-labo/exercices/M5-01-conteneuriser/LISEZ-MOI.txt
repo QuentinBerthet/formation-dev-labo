@@ -1,0 +1,6 @@
+Exercice DEV-P-M5-01 – Conteneuriser une application web
+
+mini_app/ est une petite application Flask qui fonctionne en local.
+Le Dockerfile est à créer par toi.
+
+Toutes les données sont fictives. Les fichiers fournis sont des points de départ, pas des solutions.

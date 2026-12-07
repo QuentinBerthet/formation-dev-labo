@@ -1,0 +1,1 @@
+Dockerfile volontairement perfectible (image non slim, root, faux secret de demo). Remplacer et comparer.
