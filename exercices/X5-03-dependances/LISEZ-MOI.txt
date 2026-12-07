@@ -1,0 +1,6 @@
+Exercice DEV-P-X5-03 – Contrôler la qualité des dépendances
+
+requirements_demo.txt liste les dépendances d'un projet de test avec des versions anciennes.
+Ne les installe pas sur un environnement réel : utilise un environnement virtuel.
+
+Toutes les données sont fictives. Les fichiers fournis sont des points de départ, pas des solutions.

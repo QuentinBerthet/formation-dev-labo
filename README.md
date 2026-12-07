@@ -3,7 +3,7 @@
 Ce dépôt te donne une **machine de travail dans ton navigateur**, avec Python, Git et Docker
 déjà installés. Tu n'as rien à installer sur ton ordinateur.
 
-Il sert aux exercices pratiques qui demandent Docker ou un pipeline :
+Il sert aux exercices pratiques qui demandent Docker, un pipeline, un laboratoire isolé ou un accès Internet libre :
 
 | Dossier | Exercice |
 |---|---|
@@ -11,6 +11,8 @@ Il sert aux exercices pratiques qui demandent Docker ou un pipeline :
 | `exercices/M5-02-compose` | DEV-P-M5-02 · Orchestrer une application et sa base |
 | `exercices/M5-03-image-allegee` | DEV-P-M5-03 · Réduire les risques d'une image |
 | `exercices/X5-01-pipeline` | DEV-P-X5-01 · Créer un pipeline de validation |
+| `exercices/X3-01-audit-application` | DEV-P-X3-01 · Auditer une application de lab |
+| `exercices/X5-03-dependances` | DEV-P-X5-03 · Contrôler la qualité des dépendances |
 
 Les consignes complètes, les critères de réussite et le rendu restent dans l'application
 **Formation stagiaires**. Ici, tu as seulement les fichiers de départ et ta machine de travail.
@@ -85,7 +87,13 @@ Les pipelines GitHub Actions se trouvent dans le dossier `.github/workflows/` **
 du dépôt** (pas dans le dossier de l'exercice). Tu le crées toi-même. Après un `git push`,
 le résultat apparaît dans l'onglet **Actions** de ta copie du dépôt sur GitHub.
 
-## 6. Fin du stage
+## 6. Pour l'exercice X3-01 (application vulnérable)
+
+L'application de `exercices/X3-01-audit-application` est **volontairement non sécurisée**. Elle tourne
+seulement dans ton codespace, sur `127.0.0.1` : la page que VS Code t'ouvre n'est visible que par toi.
+Ne la lance jamais sur ton ordinateur ni sur le réseau de l'entreprise, et ne change pas `127.0.0.1`.
+
+## 7. Fin du stage
 
 Ton compte et ton dépôt t'appartiennent : tu peux les garder pour montrer ton travail.
 Pense juste à supprimer ton codespace sur [github.com/codespaces](https://github.com/codespaces).

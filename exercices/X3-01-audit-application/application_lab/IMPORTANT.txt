@@ -1,0 +1,1 @@
+APPLICATION DE LABORATOIRE VOLONTAIREMENT INSECURISEE. Sur ta machine seulement (127.0.0.1). Ne pas publier, ne pas deployer et ne pas utiliser avec des donnees personnelles. Rechercher et corriger les problemes de sortie HTML et controle des acces avec des tests sans exploitation externe.
